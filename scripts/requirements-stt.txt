@@ -1,0 +1,5 @@
+# Pinned local Apple Silicon MLX STT runtime dependencies for Cadence
+mlx==0.32.5
+numpy==2.5.5
+soundfile==0.14.0
+git+https://github.com/Blaizzy/mlx-audio.git@602f00a469c025b8f48d6d95565f593aa49e12b6
